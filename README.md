@@ -154,10 +154,6 @@ Deploy easily on **Vercel**:
 
 **Shiva Prasad Chinthoju**
 
-GitHub: https://github.com/your-username
-
-LinkedIn: https://linkedin.com/in/your-linkedin
-
 ---
 
 ## 📄 License
